@@ -127,7 +127,7 @@ mvn clean test
 KATA-ANNALYNS-INFILTRATION
 ├── docs/
 │   └── img/
-│       └── testing.png
+│       └── test.png
 ├── src/
 │   ├── main/java/org/factoriaf5/infiltration/
 │   │   ├── AnnalynsInfiltration.java
